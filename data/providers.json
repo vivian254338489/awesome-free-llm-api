@@ -118,5 +118,15 @@
     "openai_compatible": true,
     "notes": "Managed infrastructure for scaling. Good for production deployments of open models.",
     "tags": ["self-hosted", "open-source", "scalable", "developer-friendly"]
+  },
+  {
+    "name": "OpenCSG",
+    "description": "Open-source LLM community and unified API platform with an OpenAI-compatible gateway for multiple models.",
+    "category": "openai-compatible",
+    "website": "https://opencsg.com",
+    "free_tier": "¥30 token credits after sign-up and identity verification, plus 1-month CSGLite subscription; credits valid 3 months",
+    "openai_compatible": true,
+    "notes": "OpenAI-compatible endpoint at https://opencsg.com/aigateway/v1. No credit card required. Joining the Open Gravity OPC Hackathon (Dec 3, 2026 - Jan 8, 2027) adds ¥20 token credits, and inviting friends adds ¥20 per person. Users report its deepseek-v4.1-flash-1017 performs notably well.",
+    "tags": ["openai-compatible", "free-tier", "multi-model", "open-source", "developer-friendly"]
   }
 ]

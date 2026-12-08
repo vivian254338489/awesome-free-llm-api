@@ -58,6 +58,7 @@ response = openai.ChatCompletion.create(
 | LocalAI | Self-Hosted / Open Source Alternatives | Unlimited (hardware dependent) | Yes | Requires compatible hardware, preferably GPU. Good... | https://localai.io |
 | Ollama | Self-Hosted / Open Source Alternatives | Unlimited (hardware dependent) | No | Excellent for local development and testing. Suppo... | https://ollama.ai |
 | Anyscale | Self-Hosted / Open Source Alternatives | Free trial credits | Yes | Managed infrastructure for scaling. Good for produ... | https://anyscale.com |
+| OpenCSG | OpenAI-Compatible APIs | ¥30 token credits after sign-up and identity verification, plus 1-month CSGLite subscription; credits valid 3 months | Yes | OpenAI-compatible endpoint at https://opencsg.com/a... | https://opencsg.com |
 
 <!-- AUTO-GENERATED-COMPARISON-END -->
 
@@ -143,6 +144,14 @@ response = openai.ChatCompletion.create(
 - **Models**: See provider documentation
 - **OpenAI-Compatible**: Yes
 - **Notes**: Easy deployment of many open-source models. Good for experimentation.
+
+### OpenCSG
+
+- **Website**: [https://opencsg.com](https://opencsg.com)
+- **Free Tier**: ¥30 token credits after sign-up and identity verification, plus 1-month CSGLite subscription; credits valid 3 months
+- **Models**: See provider documentation
+- **OpenAI-Compatible**: Yes
+- **Notes**: OpenAI-compatible endpoint at https://opencsg.com/aigateway/v1. No credit card required. Joining the Open Gravity OPC Hackathon (Dec 3, 2026 - Jan 8, 2027) adds ¥20 token credits, and inviting friends adds ¥20 per person. Users report its deepseek-v4.1-flash-1017 performs notably well.
 
 
 ### Self-Hosted / Open Source Alternatives
