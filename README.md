@@ -47,6 +47,7 @@ response = openai.ChatCompletion.create(
 | Provider | Category | Free Tier | OpenAI-Compatible | Notes | Website |
 |----------|----------|-----------|-------------------|-------|---------|
 | tken.shop | OpenAI-Compatible APIs | Daily random free API access | Yes | OpenAI-compatible format for easy migration. Daily... | https://tken.shop |
+| [GrexLabs](https://grexlabs.in) | 21 free models, no card | — | — | — | — |
 | GroqCloud | Free Tier APIs | 14,000 tokens per minute, 10,000 requests per day | Yes | Known for very fast inference speeds. Good for lat... | https://console.groq.com |
 | Cohere | Free Tier APIs | Free tier with usage limits; trial credits available | No | Strong on embeddings and specific use cases. Good ... | https://cohere.com |
 | AI21 Studio | Free Tier APIs | Free tier with monthly token allocation | No | Jurassic-2 models known for high-quality output. G... | https://studio.ai21.com |
